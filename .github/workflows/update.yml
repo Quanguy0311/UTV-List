@@ -21,6 +21,6 @@ jobs:
       - run: |
           git config user.name "UTV Bot"
           git config user.email "bot@utv.local"
-          git add List.m3u
+          git add -A
           git commit -m "Update List.m3u" || echo "No changes"
           git push
